@@ -6,8 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/AR_Car_Show_Case.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Scenes/Ring_Catalogue.unity
+    guid: bd02f930b72d1d847bbb0b15f8e4e72a
   m_configObjects:
     UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: d665d9b90f5a59640ba7cedb17593351, type: 2}
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
